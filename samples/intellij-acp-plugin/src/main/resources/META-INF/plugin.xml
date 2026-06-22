@@ -1,0 +1,19 @@
+<idea-plugin>
+    <id>com.agentclientprotocol.samples.intellij-acp</id>
+    <name>ACP Chat (Sample)</name>
+    <vendor url="https://agentclientprotocol.com">ACP Kotlin SDK</vendor>
+
+    <description><![CDATA[
+        Minimal sample plugin: a Tool Window that acts as an <b>ACP client</b> and chats
+        with an external ACP agent (default <code>qwen --acp</code>) over STDIO.
+        Built on the ACP Kotlin SDK — demonstrates initialize → newSession → streaming prompt.
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow id="ACP Chat"
+                    anchor="right"
+                    factoryClass="com.agentclientprotocol.samples.intellij.AcpToolWindowFactory"/>
+    </extensions>
+</idea-plugin>
