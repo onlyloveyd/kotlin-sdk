@@ -13,7 +13,7 @@ dependencies {
 }
 
 application {
-    mainClass.set("com.agentclientprotocol.samples.client.ClientSampleKt")
+    mainClass.set(project.findProperty("mainClass") as? String ?: "com.agentclientprotocol.samples.SimpleAgentAppKt")
 }
 
 kotlin {
